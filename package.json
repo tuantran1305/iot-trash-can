@@ -1,0 +1,21 @@
+{
+  "name": "class-points-electron",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Electron app to display class points from ThingsBoard and redeem vouchers.",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build": "echo Build step not configured",
+    "format": "node scripts/format.js"
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "prettier": "^3.1.1"
+  }
+}

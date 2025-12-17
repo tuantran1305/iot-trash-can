@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thùng Rác Thông Minh</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <div class="brand">
+        <img class="logo" src="../../assets/logo.jpg" alt="Logo Trường" />
+        <div>
+          <h1>Thùng Rác Thông Minh</h1>
+          <div class="school">Trường THCS Nguyễn Bỉnh Khiêm - Hòa Khánh, Đà Nẵng</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="refresh">↻ Làm mới</button>
+        <span id="status" class="status"></span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="card shell">
+      <div class="tabs">
+        <button class="tab active" data-tab="info">Thông tin</button>
+        <button class="tab" data-tab="leader">Bảng xếp hạng</button>
+        <button class="tab" data-tab="logout">Log out</button>
+      </div>
+      <div class="tab-content" id="tab-info">
+        <section id="class-info">
+          <div class="info-header">
+            <h2>Lớp 6A</h2>
+            <div class="info-stats">
+              <div class="stat-item">
+                <span class="stat-label">Thành viên:</span>
+                <span class="stat-value">30</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Số thẻ:</span>
+                <span class="stat-value">2</span>
+              </div>
+            </div>
+          </div>
+          <div class="cards-grid">
+            <div class="card-item">
+              <h3>Thẻ 1</h3>
+              <div class="card-points"><span id="card1-point">0</span> điểm</div>
+              <div class="card-higher">Tổng tích lũy: <span id="card1-higher">0</span></div>
+            </div>
+            <div class="card-item">
+              <h3>Thẻ 2</h3>
+              <div class="card-points"><span id="card2-point">0</span> điểm</div>
+              <div class="card-higher">Tổng tích lũy: <span id="card2-higher">0</span></div>
+            </div>
+          </div>
+          <div class="vouchers-section">
+            <h3>Đổi quà</h3>
+            <div class="vouchers-large">
+              <div class="voucher-large" data-cost="5">
+                <img src="../../assets/winmart.png" alt="WinMart" />
+                <button class="btn-redeem">WinMart -5đ</button>
+              </div>
+              <div class="voucher-large" data-cost="10">
+                <img src="../../assets/fahasa.png" alt="Fahasa" />
+                <button class="btn-redeem">Fahasa -10đ</button>
+              </div>
+              <div class="voucher-large" data-cost="15">
+                <img src="../../assets/jumparena.png" alt="Jump" />
+                <button class="btn-redeem">Jump Arena -15đ</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="tab-content hidden" id="tab-leader">
+        <section id="leaderboard">
+          <h2 class="leaderboard-title">Bảng Xếp Hạng Tích Lũy Điểm</h2>
+          <div class="leaderboard-chart" id="chart"></div>
+          <ul class="leaderboard-list"></ul>
+        </section>
+      </div>
+      <div class="tab-content hidden" id="tab-logout">
+        <div class="logout-box">
+          <p>Bạn muốn đăng xuất khỏi ThingsBoard?</p>
+          <button id="btn-logout">Đăng xuất</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng nhập - Thùng Rác Thông Minh</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-header">
+      <img src="../../assets/logo.jpg" alt="Logo" class="logo" />
+      <h1>Thùng Rác Thông Minh</h1>
+      <p class="subtitle">Trường THCS Nguyễn Bỉnh Khiêm - Hòa Khánh, Đà Nẵng</p>
+    </div>
+
+    <div class="login-form">
+      <h2>Đăng nhập ThingsBoard</h2>
+      
+      <div class="form-group">
+        <label for="tb-user">Email</label>
+        <input id="tb-user" type="email" placeholder="example@gmail.com" value="tuan.tran.uht@gmail.com" />
+      </div>
+      
+      <div class="form-group">
+        <label for="tb-pass">Mật khẩu</label>
+        <input id="tb-pass" type="password" placeholder="Nhập mật khẩu" value="12345678" />
+      </div>
+
+      <button id="btn-login" class="btn-primary">Đăng nhập</button>
+      
+      <div id="login-status" class="status"></div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
